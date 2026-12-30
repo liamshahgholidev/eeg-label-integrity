@@ -1,0 +1,168 @@
+{
+  "description": "Review fixture manifest: source filename mappings; hashes pinned at retrieval, not proof of acquisition identity. Foodcat EDF checked against pinned git-annex pointer.",
+  "records": {
+    "S001R01": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S001R01.edf",
+          "sha256": "4743b736131a7e147c150e8b37711029b6cda5e356c4b3e8261a03cdcaaf8b0c",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf"
+        },
+        "events": {
+          "filename": "S001R01-events.tsv",
+          "sha256": "e66fb3fccce06060b5eb5cfdf5ed4fca63d85fe724113bcf4c75c98809f696b9",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-1_events.tsv"
+        },
+        "reference": {
+          "filename": "S001R01-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-1_eeg.json"
+        }
+      }
+    },
+    "S001R02": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S001R02.edf",
+          "sha256": "31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R02.edf"
+        },
+        "events": {
+          "filename": "S001R02-events.tsv",
+          "sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_events.tsv"
+        },
+        "reference": {
+          "filename": "S001R02-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_eeg.json"
+        }
+      }
+    },
+    "S002R01": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S002R01.edf",
+          "sha256": "d542689b31c977838f20b1a2062865b98ecf10a7e9702f56f101000d47f2ec68",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S002/S002R01.edf"
+        },
+        "events": {
+          "filename": "S002R01-events.tsv",
+          "sha256": "e66fb3fccce06060b5eb5cfdf5ed4fca63d85fe724113bcf4c75c98809f696b9",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-002/eeg/sub-002_task-motion_run-1_events.tsv"
+        },
+        "reference": {
+          "filename": "S002R01-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-002/eeg/sub-002_task-motion_run-1_eeg.json"
+        }
+      }
+    },
+    "S002R02": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S002R02.edf",
+          "sha256": "666a9299341ece77522df050b1ddd128179a540548d82642ba975a65b4f6d84e",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S002/S002R02.edf"
+        },
+        "events": {
+          "filename": "S002R02-events.tsv",
+          "sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-002/eeg/sub-002_task-motion_run-2_events.tsv"
+        },
+        "reference": {
+          "filename": "S002R02-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-002/eeg/sub-002_task-motion_run-2_eeg.json"
+        }
+      }
+    },
+    "S003R01": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S003R01.edf",
+          "sha256": "2af68afa8d4f158a7ae7f3903b66f0947925880639b7a8b5b6bb13b0c6c50f96",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S003/S003R01.edf"
+        },
+        "events": {
+          "filename": "S003R01-events.tsv",
+          "sha256": "e66fb3fccce06060b5eb5cfdf5ed4fca63d85fe724113bcf4c75c98809f696b9",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-003/eeg/sub-003_task-motion_run-1_events.tsv"
+        },
+        "reference": {
+          "filename": "S003R01-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-003/eeg/sub-003_task-motion_run-1_eeg.json"
+        }
+      }
+    },
+    "S003R02": {
+      "dataset": "EEGMMIDB 1.0.0 + ds004362",
+      "files": {
+        "edf": {
+          "filename": "S003R02.edf",
+          "sha256": "41044fea497e05650c4b1f4009011b44a50a6cefd55d5afa9e1d1b7988afd6e5",
+          "source": "https://physionet.org/files/eegmmidb/1.0.0/S003/S003R02.edf"
+        },
+        "events": {
+          "filename": "S003R02-events.tsv",
+          "sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-003/eeg/sub-003_task-motion_run-2_events.tsv"
+        },
+        "reference": {
+          "filename": "S003R02-reference.json",
+          "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-003/eeg/sub-003_task-motion_run-2_eeg.json"
+        }
+      }
+    },
+    "foodcat-sub-01": {
+      "dataset": "OpenNeuro ds008940",
+      "files": {
+        "edf": {
+          "checksum_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-01/eeg/sub-01_task-foodcat_eeg.edf",
+          "filename": "foodcat-sub-01.edf",
+          "sha256": "d553ab372027bdaecbc1c49c19d9f1471f52dfeea44c8c6167471c05436361dc",
+          "source": "https://s3.amazonaws.com/openneuro.org/ds008940/sub-01/eeg/sub-01_task-foodcat_eeg.edf"
+        },
+        "events": {
+          "filename": "foodcat-sub-01-events.tsv",
+          "sha256": "91d31a3c4d7f6ae65fe8cbb409d280d623105ad8eaeda53d1e323dc8bce0e4c4",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-01/eeg/sub-01_task-foodcat_events.tsv"
+        },
+        "reference": {
+          "filename": "foodcat-sub-01-reference.json",
+          "sha256": "40edaf94189148d952ce08fbc87b72861e2437ccb64e13f2638c5b0d70675508",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-01/eeg/sub-01_task-foodcat_eeg.json"
+        }
+      }
+    },
+    "foodcat-sub-02": {
+      "dataset": "OpenNeuro ds008940",
+      "files": {
+        "edf": {
+          "checksum_source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-02/eeg/sub-02_task-foodcat_eeg.edf",
+          "filename": "foodcat-sub-02.edf",
+          "sha256": "576586da477f5d9166dc96e3aed1efc8c53232dc081b4f1bdcfdb5abca6750e8",
+          "source": "https://s3.amazonaws.com/openneuro.org/ds008940/sub-02/eeg/sub-02_task-foodcat_eeg.edf"
+        },
+        "events": {
+          "filename": "foodcat-sub-02-events.tsv",
+          "sha256": "5b2fd1c461ae8f1db4dccf62c8b504dbb436d326a213cc8ed1be4ea02888a4db",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-02/eeg/sub-02_task-foodcat_events.tsv"
+        },
+        "reference": {
+          "filename": "foodcat-sub-02-reference.json",
+          "sha256": "bd2b7212fce5aa5d09c64ead026dd5e8c66f6ba747b4833a5870e4d7532ba2d4",
+          "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds008940/92c77796322d32a61a5048a9a2511959f13c17a5/sub-02/eeg/sub-02_task-foodcat_eeg.json"
+        }
+      }
+    }
+  },
+  "schema_version": 1
+}

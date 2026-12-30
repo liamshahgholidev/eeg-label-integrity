@@ -1,0 +1,179 @@
+{
+  "schema_version": "1",
+  "tool_version": "0.2.0",
+  "recording": {
+    "SamplingFrequency": 160.0,
+    "RecordingDuration": 61.0,
+    "EEGChannelCount": 64,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "samples": 9760,
+    "annotations": 1,
+    "eeg_channels_used_for_spectrum": 64
+  },
+  "checks": [
+    {
+      "check": "SamplingFrequency",
+      "status": "not_checked",
+      "observed": 160.0,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "RecordingDuration",
+      "status": "not_checked",
+      "observed": 61.0,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "EEGChannelCount",
+      "status": "not_checked",
+      "observed": 64,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "EOGChannelCount",
+      "status": "not_checked",
+      "observed": 0,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "ECGChannelCount",
+      "status": "not_checked",
+      "observed": 0,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "EMGChannelCount",
+      "status": "not_checked",
+      "observed": 0,
+      "declared": null,
+      "detail": "Missing or non-numeric declaration"
+    },
+    {
+      "check": "PowerLineFrequency.signal",
+      "status": "not_checked",
+      "observed": 60,
+      "declared": null,
+      "detail": "No supported (50/60 Hz) numeric declaration"
+    },
+    {
+      "check": "annotations.bounds",
+      "status": "match",
+      "observed": [],
+      "declared": null,
+      "detail": "1-based rows with out-of-recording or invalid bounds; inspect rather than auto-correct"
+    },
+    {
+      "check": "events.bounds",
+      "status": "inconclusive",
+      "observed": {
+        "out_of_bounds_or_negative_duration": [],
+        "unknown": [
+          1
+        ],
+        "negative_onset": []
+      },
+      "declared": null,
+      "detail": "Negative onset is allowed by BIDS and noted only; 1-based data-row indices."
+    },
+    {
+      "check": "provenance.pairing",
+      "status": "match",
+      "observed": {
+        "files": {
+          "edf": {
+            "status": "match",
+            "expected_sha256": "31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e",
+            "observed_sha256": "31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e",
+            "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R02.edf"
+          },
+          "events": {
+            "status": "match",
+            "expected_sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f",
+            "observed_sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f",
+            "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_events.tsv"
+          },
+          "reference": {
+            "status": "match",
+            "expected_sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+            "observed_sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de",
+            "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_eeg.json"
+          }
+        },
+        "untracked_companions": []
+      },
+      "declared": "S001R02",
+      "detail": "Byte identity relative to the supplied manifest only; not an authenticity or scientific-validity guarantee."
+    }
+  ],
+  "line_evidence": {
+    "status": "supported",
+    "inferred_candidate_hz": 60,
+    "candidates": {
+      "50": {
+        "observable": true,
+        "median_prominence_db": -0.322,
+        "fraction_channels_ge_6db": 0.0,
+        "channels_scored": 64,
+        "supported": false
+      },
+      "60": {
+        "observable": true,
+        "median_prominence_db": 7.205,
+        "fraction_channels_ge_6db": 0.6562,
+        "channels_scored": 64,
+        "supported": true
+      }
+    },
+    "valid_channels": 64,
+    "analyzed_seconds": 61.0,
+    "method": {
+      "window_seconds": 4,
+      "overlap_fraction": 0.5,
+      "peak_half_width_hz": 0.5,
+      "background_offset_hz": [
+        2,
+        5
+      ],
+      "threshold_db": 6.0,
+      "min_channel_fraction": 0.5
+    },
+    "reason": "One candidate has a spatially widespread narrow spectral peak"
+  },
+  "limitations": [
+    "This tool does not certify BIDS compliance or clinical fitness.",
+    "Line-noise detector is an unvalidated heuristic, not evidence of hardware frequency by itself.",
+    "PSD uses up to 120 s from the start, excluding marked bad channels but without artifact cleaning.",
+    "Absence of a peak does not establish that the metadata are wrong.",
+    "No metadata or signal files are modified.",
+    "Pairing matches byte hashes only against a user-trusted manifest; a wrong manifest can still match."
+  ],
+  "provenance": {
+    "edf": {
+      "file": "S001R02.edf",
+      "sha256": "31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e"
+    },
+    "reference": {
+      "file": "S001R02-reference.json",
+      "sha256": "37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de"
+    },
+    "events": {
+      "file": "S001R02-events.tsv",
+      "sha256": "5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f"
+    },
+    "manifest": {
+      "file": "validation-manifest.json",
+      "sha256": "f9a7beb090781a530308d43acd2a849736bd2d0a54e1d15e6f3be0bd655d20ed"
+    }
+  },
+  "versions": {
+    "mne": "1.13.2",
+    "numpy": "2.3.5"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "PowerLineFrequency": 50,
+  "RecordingDuration": 120,
+  "SamplingFrequency": 160,
+  "EEGChannelCount": 64
+}

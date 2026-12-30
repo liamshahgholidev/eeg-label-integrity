@@ -1,0 +1,496 @@
+[
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S001",
+    "condition": "open",
+    "max_abs_uv": 263.99999999999994,
+    "max_channel_peak_to_peak_uv": 501.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.9733333333333334,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S001",
+    "condition": "closed",
+    "max_abs_uv": 334.0,
+    "max_channel_peak_to_peak_uv": 628.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 1.0,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S002",
+    "condition": "open",
+    "max_abs_uv": 258.0,
+    "max_channel_peak_to_peak_uv": 388.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.11333333333333333,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S002",
+    "condition": "closed",
+    "max_abs_uv": 203.0,
+    "max_channel_peak_to_peak_uv": 405.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.6,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S003",
+    "condition": "open",
+    "max_abs_uv": 233.0,
+    "max_channel_peak_to_peak_uv": 436.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.9333333333333333,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S003",
+    "condition": "closed",
+    "max_abs_uv": 385.0,
+    "max_channel_peak_to_peak_uv": 603.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.9666666666666667,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S004",
+    "condition": "open",
+    "max_abs_uv": 99.99999999999999,
+    "max_channel_peak_to_peak_uv": 172.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.02,
+    "max_fraction_at_observed_min_or_max": 0.00025,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S004",
+    "condition": "closed",
+    "max_abs_uv": 109.0,
+    "max_channel_peak_to_peak_uv": 209.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.10666666666666667,
+    "max_fraction_at_observed_min_or_max": 0.00025,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S005",
+    "condition": "open",
+    "max_abs_uv": 127.0,
+    "max_channel_peak_to_peak_uv": 232.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.4866666666666667,
+    "max_fraction_at_observed_min_or_max": 0.00025,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S005",
+    "condition": "closed",
+    "max_abs_uv": 173.0,
+    "max_channel_peak_to_peak_uv": 276.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.44666666666666666,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S006",
+    "condition": "open",
+    "max_abs_uv": 70.99999999999999,
+    "max_channel_peak_to_peak_uv": 135.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.0,
+    "max_fraction_at_observed_min_or_max": 0.00025,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S006",
+    "condition": "closed",
+    "max_abs_uv": 73.0,
+    "max_channel_peak_to_peak_uv": 139.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.0,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S007",
+    "condition": "open",
+    "max_abs_uv": 158.0,
+    "max_channel_peak_to_peak_uv": 307.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.86,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S007",
+    "condition": "closed",
+    "max_abs_uv": 218.0,
+    "max_channel_peak_to_peak_uv": 421.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 1.0,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S008",
+    "condition": "open",
+    "max_abs_uv": 137.0,
+    "max_channel_peak_to_peak_uv": 258.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.03333333333333333,
+    "max_fraction_at_observed_min_or_max": 0.00025,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S008",
+    "condition": "closed",
+    "max_abs_uv": 173.0,
+    "max_channel_peak_to_peak_uv": 283.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.20666666666666667,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S009",
+    "condition": "open",
+    "max_abs_uv": 225.0,
+    "max_channel_peak_to_peak_uv": 449.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 1.0,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S009",
+    "condition": "closed",
+    "max_abs_uv": 244.0,
+    "max_channel_peak_to_peak_uv": 440.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 1.0,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S010",
+    "condition": "open",
+    "max_abs_uv": 329.0,
+    "max_channel_peak_to_peak_uv": 544.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.9933333333333333,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "EEGMMIDB",
+    "subject": "S010",
+    "condition": "closed",
+    "max_abs_uv": 530.0,
+    "max_channel_peak_to_peak_uv": 1013.0,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.9933333333333333,
+    "max_fraction_at_observed_min_or_max": 0.000125,
+    "finite": true,
+    "duration_s": 50.0,
+    "sampling_hz": 160.0,
+    "channels": [
+      "O1",
+      "Oz",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "T0"
+    ]
+  },
+  {
+    "dataset": "ds008940",
+    "subject": "foodcat-sub-01",
+    "condition": "open",
+    "max_abs_uv": 4206.660547219043,
+    "max_channel_peak_to_peak_uv": 264.0933158617536,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.025,
+    "max_fraction_at_observed_min_or_max": 0.00078125,
+    "finite": true,
+    "duration_s": 20.0,
+    "sampling_hz": 128.0,
+    "channels": [
+      "O1",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "boundary",
+      "categorize/meat",
+      "categorize/unknown",
+      "categorize/veg",
+      "rest_eyesclosed",
+      "rest_eyesopen"
+    ]
+  },
+  {
+    "dataset": "ds008940",
+    "subject": "foodcat-sub-01",
+    "condition": "closed",
+    "max_abs_uv": 4250.762789654384,
+    "max_channel_peak_to_peak_uv": 224.60339786373743,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.025,
+    "max_fraction_at_observed_min_or_max": 0.00078125,
+    "finite": true,
+    "duration_s": 20.0,
+    "sampling_hz": 128.0,
+    "channels": [
+      "O1",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "boundary",
+      "categorize/meat",
+      "categorize/unknown",
+      "categorize/veg",
+      "rest_eyesclosed",
+      "rest_eyesopen"
+    ]
+  },
+  {
+    "dataset": "ds008940",
+    "subject": "foodcat-sub-02",
+    "condition": "open",
+    "max_abs_uv": 4234.87051404593,
+    "max_channel_peak_to_peak_uv": 151.28036311894448,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.0,
+    "max_fraction_at_observed_min_or_max": 0.000390625,
+    "finite": true,
+    "duration_s": 20.0,
+    "sampling_hz": 128.0,
+    "channels": [
+      "O1",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "boundary",
+      "categorize/meat",
+      "categorize/veg",
+      "rest_eyesclosed",
+      "rest_eyesopen"
+    ]
+  },
+  {
+    "dataset": "ds008940",
+    "subject": "foodcat-sub-02",
+    "condition": "closed",
+    "max_abs_uv": 4233.846,
+    "max_channel_peak_to_peak_uv": 143.58678568703726,
+    "fraction_channel_seconds_p2p_gt_150uv": 0.0,
+    "max_fraction_at_observed_min_or_max": 0.00078125,
+    "finite": true,
+    "duration_s": 20.0,
+    "sampling_hz": 128.0,
+    "channels": [
+      "O1",
+      "O2"
+    ],
+    "annotation_descriptions": [
+      "boundary",
+      "categorize/meat",
+      "categorize/veg",
+      "rest_eyesclosed",
+      "rest_eyesopen"
+    ]
+  }
+]

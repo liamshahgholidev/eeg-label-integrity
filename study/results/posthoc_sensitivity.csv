@@ -1,0 +1,25 @@
+dataset,subject,threshold_uv,retained_pairs,available_pairs,contrast_db,status
+EEGMMIDB,S001,150,0,25,,insufficient retained windows
+EEGMMIDB,S001,300,0,25,,insufficient retained windows
+EEGMMIDB,S002,150,3,25,,insufficient retained windows
+EEGMMIDB,S002,300,19,25,8.936715557412304,evaluated
+EEGMMIDB,S003,150,0,25,,insufficient retained windows
+EEGMMIDB,S003,300,7,25,,insufficient retained windows
+EEGMMIDB,S004,150,22,25,13.753435110100202,evaluated
+EEGMMIDB,S004,300,25,25,13.705878038002094,evaluated
+EEGMMIDB,S005,150,25,25,2.42819196269183,evaluated
+EEGMMIDB,S005,300,25,25,2.42819196269183,evaluated
+EEGMMIDB,S006,150,25,25,0.8062430387553333,evaluated
+EEGMMIDB,S006,300,25,25,0.8062430387553333,evaluated
+EEGMMIDB,S007,150,0,25,,insufficient retained windows
+EEGMMIDB,S007,300,21,25,4.4013441751412055,evaluated
+EEGMMIDB,S008,150,16,25,5.114626365630254,evaluated
+EEGMMIDB,S008,300,25,25,8.00093245444489,evaluated
+EEGMMIDB,S009,150,0,25,,insufficient retained windows
+EEGMMIDB,S009,300,25,25,4.081724207247014,evaluated
+EEGMMIDB,S010,150,0,25,,insufficient retained windows
+EEGMMIDB,S010,300,5,25,,insufficient retained windows
+ds008940,foodcat-sub-01,150,10,10,9.760640833743944,evaluated
+ds008940,foodcat-sub-01,300,10,10,9.760640833743944,evaluated
+ds008940,foodcat-sub-02,150,10,10,2.510408465600174,evaluated
+ds008940,foodcat-sub-02,300,10,10,2.510408465600174,evaluated

@@ -1,0 +1,16 @@
+EEG Integrity Checker | read-only audit
+MATCH         SamplingFrequency: declared=160 observed=160.0
+MISMATCH      RecordingDuration: declared=120 observed=61.0
+MATCH         EEGChannelCount: declared=64 observed=64
+NOT_CHECKED   EOGChannelCount: declared=None observed=0
+NOT_CHECKED   ECGChannelCount: declared=None observed=0
+NOT_CHECKED   EMGChannelCount: declared=None observed=0
+MATCH         reference.SamplingFrequency: declared=160 observed=160
+MISMATCH      reference.RecordingDuration: declared=120 observed=61
+MATCH         reference.EEGChannelCount: declared=64 observed=64
+MISMATCH      reference.PowerLineFrequency: declared=50 observed=60
+SUSPECT       PowerLineFrequency.signal: declared=50 observed=60
+MATCH         annotations.bounds: declared=None observed=[]
+INCONCLUSIVE  events.bounds: declared=None observed={'out_of_bounds_or_negative_duration': [], 'unknown': [1], 'negative_onset': []}
+Spectral evidence: {"50": {"observable": true, "median_prominence_db": -0.322, "fraction_channels_ge_6db": 0.0, "channels_scored": 64, "supported": false}, "60": {"observable": true, "median_prominence_db": 7.205, "fraction_channels_ge_6db": 0.6562, "channels_scored": 64, "supported": true}}
+Report written: examples/audit-report.json

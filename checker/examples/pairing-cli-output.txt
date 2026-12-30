@@ -1,0 +1,13 @@
+EEG Integrity Checker | read-only audit
+NOT_CHECKED   SamplingFrequency: declared=None observed=160.0
+NOT_CHECKED   RecordingDuration: declared=None observed=61.0
+NOT_CHECKED   EEGChannelCount: declared=None observed=64
+NOT_CHECKED   EOGChannelCount: declared=None observed=0
+NOT_CHECKED   ECGChannelCount: declared=None observed=0
+NOT_CHECKED   EMGChannelCount: declared=None observed=0
+NOT_CHECKED   PowerLineFrequency.signal: declared=None observed=60
+MATCH         annotations.bounds: declared=None observed=[]
+INCONCLUSIVE  events.bounds: declared=None observed={'out_of_bounds_or_negative_duration': [], 'unknown': [1], 'negative_onset': []}
+MATCH         provenance.pairing: declared=S001R02 observed={'files': {'edf': {'status': 'match', 'expected_sha256': '31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e', 'observed_sha256': '31a95e0a880e6c3d89960d9d62c144f24cc4e9f5d7e93c7f864ef61cd49e847e', 'source': 'https://physionet.org/files/eegmmidb/1.0.0/S001/S001R02.edf'}, 'events': {'status': 'match', 'expected_sha256': '5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f', 'observed_sha256': '5c18c3663a65cbcd54c8cc9b2f727ed76a02011632eff3cf708cd46fad7eee5f', 'source': 'https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_events.tsv'}, 'reference': {'status': 'match', 'expected_sha256': '37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de', 'observed_sha256': '37976029827423a7b9656c447ed9be63fe7c8a07c206917158d721bb47be28de', 'source': 'https://raw.githubusercontent.com/OpenNeuroDatasets/ds004362/b06b87a95a0c02739f9b5effd955e513f745551d/sub-001/eeg/sub-001_task-motion_run-2_eeg.json'}}, 'untracked_companions': []}
+Spectral evidence: {"50": {"observable": true, "median_prominence_db": -0.322, "fraction_channels_ge_6db": 0.0, "channels_scored": 64, "supported": false}, "60": {"observable": true, "median_prominence_db": 7.205, "fraction_channels_ge_6db": 0.6562, "channels_scored": 64, "supported": true}}
+Report written: examples/pairing-audit.json

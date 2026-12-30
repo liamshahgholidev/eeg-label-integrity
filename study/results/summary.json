@@ -1,0 +1,40 @@
+{
+  "primary": {
+    "n": 10,
+    "closed_higher": 10,
+    "open_higher": 0,
+    "equal": 0,
+    "median_correct_db": 8.749663997104474,
+    "median_correct_ratio_geometric_median": 7.4983619411711055,
+    "median_all_swapped_db": -8.749663997104474,
+    "median_swapped_ratio": 0.1333624607408346,
+    "median_even_swapped_db": 0.5072976477568322,
+    "mean_correct_db": 7.701740134630443,
+    "mean_even_swapped_db": -0.8495028066253084,
+    "first60_sign_agreement": 10,
+    "median_welch_sign_agreement": 10
+  },
+  "secondary": {
+    "n": 2,
+    "closed_higher": 2,
+    "open_higher": 0,
+    "equal": 0,
+    "median_correct_db": 6.480132512604106,
+    "median_correct_ratio_geometric_median": 4.446448343340956,
+    "median_all_swapped_db": -6.480132512604106,
+    "median_swapped_ratio": 0.22489859833806677,
+    "median_even_swapped_db": 4.075591662868296,
+    "mean_correct_db": 6.480132512604106,
+    "mean_even_swapped_db": 4.075591662868296,
+    "first60_sign_agreement": null,
+    "median_welch_sign_agreement": null
+  },
+  "versions": {
+    "mne": "1.13.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "exclusions": [],
+  "max_abs_uv": 4250.762789654384,
+  "max_fraction_gt150uv": 1.0
+}
